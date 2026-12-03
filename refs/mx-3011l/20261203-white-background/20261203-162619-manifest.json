@@ -1,0 +1,14 @@
+[
+  {
+    "label": "silver-new-photo",
+    "source": "/Users/fengzetong/百度网盘/Codex项目文件/alibaba/过程文件/2026-12-03_MX-3011L黑白白底图/silver-product-reference.jpg",
+    "repo_path": "refs/mx-3011l/20261203-white-background/20261203-162619-01-silver-new-photo-8ddd179970.jpg",
+    "url": "https://raw.githubusercontent.com/mingxiongLighting/codex-ai-image-refs/main/refs/mx-3011l/20261203-white-background/20261203-162619-01-silver-new-photo-8ddd179970.jpg"
+  },
+  {
+    "label": "black-original-photo",
+    "source": "/Users/fengzetong/百度网盘/Codex项目文件/alibaba/过程文件/2026-12-03_MX-3011L黑白白底图/black-product-reference.jpg",
+    "repo_path": "refs/mx-3011l/20261203-white-background/20261203-162619-02-black-original-photo-f73faa1aa1.jpg",
+    "url": "https://raw.githubusercontent.com/mingxiongLighting/codex-ai-image-refs/main/refs/mx-3011l/20261203-white-background/20261203-162619-02-black-original-photo-f73faa1aa1.jpg"
+  }
+]
